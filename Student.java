@@ -6,6 +6,7 @@ public class Student
   { int age =25;
     String name = "varun";
     System.out.println("Age = " + age);
+    System.out.println("Name" + name);
 
   }
 }
